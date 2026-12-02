@@ -34,6 +34,19 @@
 
 ***
 
+## Training datasets
+
+The private Hugging Face dataset contains the original MIDI for 1,957,506 pretraining records and 332,057 text-to-MIDI fine-tuning records. The fine-tuning manifests include captions and the original training, validation and test splits. [Amadeus AMD original MIDI](https://huggingface.co/datasets/longyu1315/amadeus-amd-midi)
+
+Sign in with an account that has access to the dataset.
+
+```bash
+hf auth login
+hf download longyu1315/amadeus-amd-midi --repo-type dataset --local-dir amd
+```
+
+The dataset card shows how to download only the fine-tuning collection and locate a MIDI file from its manifest entry.
+
 ## ⚙️ Installation and Usage
 
 Set up the environment (inference only):
