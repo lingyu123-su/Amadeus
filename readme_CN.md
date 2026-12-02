@@ -26,12 +26,9 @@
 
 ## 训练数据集
 
-私有 Hugging Face 仓库收录了 1,957,506 条预训练样本和 332,057 条文本到 MIDI 微调样本对应的原始 MIDI。微调清单保留配对文本和原有的训练、验证及测试划分。[Amadeus AMD 原始 MIDI 数据集](https://huggingface.co/datasets/longyu1315/amadeus-amd-midi)
-
-请使用有数据集访问权限的 Hugging Face 账号登录。
+公开的 Hugging Face 仓库收录了 1,957,506 条预训练样本和 332,057 条文本到 MIDI 微调样本对应的原始 MIDI。微调清单保留配对文本和原有的训练、验证及测试划分。[Amadeus AMD 原始 MIDI 数据集](https://huggingface.co/datasets/longyu1315/amadeus-amd-midi)
 
 ```bash
-hf auth login
 hf download longyu1315/amadeus-amd-midi --repo-type dataset --local-dir amd
 ```
 
